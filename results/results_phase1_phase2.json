@@ -1,0 +1,153 @@
+{
+  "baseline": {
+    "gaussian_noise": {
+      "1": {
+        "top1": 80.95,
+        "top5": 98.75
+      },
+      "2": {
+        "top1": 61.8,
+        "top5": 96.3
+      },
+      "3": {
+        "top1": 43.2,
+        "top5": 88.95
+      },
+      "4": {
+        "top1": 34.7,
+        "top5": 83.25
+      },
+      "5": {
+        "top1": 28.4,
+        "top5": 79.2
+      }
+    },
+    "motion_blur": {
+      "1": {
+        "top1": 88.7,
+        "top5": 99.7
+      },
+      "2": {
+        "top1": 81.5,
+        "top5": 99.3
+      },
+      "3": {
+        "top1": 72.5,
+        "top5": 98.15
+      },
+      "4": {
+        "top1": 71.65,
+        "top5": 98.1
+      },
+      "5": {
+        "top1": 63.15,
+        "top5": 96.1
+      }
+    }
+  },
+  "our_ttt": {
+    "gaussian_noise": {
+      "1": {
+        "top1": 84.65,
+        "top5": 99.05,
+        "avg_loss_rot": 1.4235513806343079,
+        "avg_loss_ent": 0.22587144002318382
+      },
+      "2": {
+        "top1": 71.55,
+        "top5": 98.0,
+        "avg_loss_rot": 1.4234999641776085,
+        "avg_loss_ent": 0.2913604360073805
+      },
+      "3": {
+        "top1": 57.5,
+        "top5": 94.7,
+        "avg_loss_rot": 1.4219487011432648,
+        "avg_loss_ent": 0.33378714323043823
+      },
+      "4": {
+        "top1": 50.0,
+        "top5": 91.55,
+        "avg_loss_rot": 1.4231860265135765,
+        "avg_loss_ent": 0.3733163233846426
+      },
+      "5": {
+        "top1": 43.45,
+        "top5": 89.1,
+        "avg_loss_rot": 1.4198159575462341,
+        "avg_loss_ent": 0.4051468148827553
+      }
+    },
+    "motion_blur": {
+      "1": {
+        "top1": 90.65,
+        "top5": 99.85,
+        "avg_loss_rot": 1.4178111627697945,
+        "avg_loss_ent": 0.17386457417160273
+      },
+      "2": {
+        "top1": 85.1,
+        "top5": 99.55,
+        "avg_loss_rot": 1.418179139494896,
+        "avg_loss_ent": 0.1840125098824501
+      },
+      "3": {
+        "top1": 79.3,
+        "top5": 99.05,
+        "avg_loss_rot": 1.4168647602200508,
+        "avg_loss_ent": 0.21366609446704388
+      },
+      "4": {
+        "top1": 78.45,
+        "top5": 98.9,
+        "avg_loss_rot": 1.4163739904761314,
+        "avg_loss_ent": 0.211699478328228
+      },
+      "5": {
+        "top1": 71.15,
+        "top5": 98.1,
+        "avg_loss_rot": 1.413804531097412,
+        "avg_loss_ent": 0.23286785185337067
+      }
+    }
+  },
+  "ref_ttt_numbers": {
+    "gaussian_noise": {
+      "5": 67.2
+    },
+    "motion_blur": {
+      "5": 79.8
+    }
+  },
+  "thresholds": {
+    "baseline": {
+      "gaussian_noise": 2,
+      "motion_blur": 5
+    },
+    "our_ttt": {
+      "gaussian_noise": 3,
+      "motion_blur": null
+    }
+  },
+  "config": {
+    "dataset": "CIFAR-10-C",
+    "corruptions": [
+      "gaussian_noise",
+      "motion_blur"
+    ],
+    "severities": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "accuracy_threshold": 70.0,
+    "batch_size": 128,
+    "max_images": 2000,
+    "entropy_weight": 0.5,
+    "seed": 42,
+    "ttt_strategy": "rotation+entropy, layer4+rot_head, episodic reset, lr=1e-4",
+    "reference": "Sun et al. 2020, github.com/yueatsprograms/ttt_cifar_release"
+  }
+}
