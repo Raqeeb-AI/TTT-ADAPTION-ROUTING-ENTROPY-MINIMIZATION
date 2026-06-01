@@ -8,7 +8,7 @@ Improving Model Robustness on CIFAR-10-C using Test-Time Training (TTT)
 - Ayush Kabbur (01FE23BCI020)
 - Krish Sharma (01FE23BCI033)
 
-Guide: Prof. Priyadarshini Patil
+Guide: Prof. Umma Devi
 Course: Deep Learning Minor Project
 Department of Computer Science and Engineering (AI)
 KLE Technological University
